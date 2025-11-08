@@ -1,0 +1,20 @@
+mkdir gemini-chatbot-api
+cd gemini-chatbot-api
+npm init -y 
+npm install express dotenv cors @google/genai
+
+
+isi file .env 
+GEMINI_API_KEY=your_credential_key
+
+isi pesan dengan variable text
+
+postman
+{
+    "messages": [
+        { 
+        "role": "user", 
+        "text": "Apa itu Gemini API" 
+        }
+    ]
+}
